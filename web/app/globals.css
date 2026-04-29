@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* MapLibre's stylesheet — bundled into globals so we don't fight Next/Tailwind ordering. */
+@import 'maplibre-gl/dist/maplibre-gl.css';
+
+html, body, #__next {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0b1220;
+  color: #f8fafc;
+}
+
+/* Glassmorphism panel utility used across the UI */
+.glass {
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar      { width: 8px; height: 8px; }
+::-webkit-scrollbar-track{ background: transparent; }
+::-webkit-scrollbar-thumb{ background: rgba(148, 163, 184, 0.35); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover{ background: rgba(148, 163, 184, 0.6); }

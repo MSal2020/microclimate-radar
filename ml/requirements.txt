@@ -1,0 +1,14 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+psycopg[binary]==3.2.3
+sqlalchemy==2.0.36
+opencv-python-headless==4.10.0.84
+pillow==10.4.0
+shapely==2.0.6
+matplotlib==3.9.2
+# Heavy deps below are optional locally; install on the training box.
+# torch==2.4.1
+# torchvision==0.19.1
+# onnx==1.17.0
+# onnxruntime==1.19.2
